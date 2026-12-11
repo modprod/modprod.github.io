@@ -1,3 +1,12 @@
+---
+layout: page
+sidebar: right
+title: "Final Program - OpenModelica"
+subheadline: ""
+teaser: ""
+permalink: "/program_openmodelica/"
+---
+
 # OpenModelica Annual Workshop 2026 – Final Program
 
 **Monday, February 2, 2027**
