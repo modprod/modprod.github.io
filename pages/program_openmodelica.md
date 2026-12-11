@@ -22,7 +22,7 @@ Lena Buffoni, Chair (Linköping University)
 
 ---
 
-## Session 1
+### Session 1
 
 *Session Chair: Martin Sjölund*
 
@@ -42,7 +42,7 @@ Linus Langenkamp and Bernhard Bachmann (University of Applied Sciences Bielefeld
 
 ---
 
-## Session 2
+### Session 2
 
 *Session Chair: Francesco Casella*
 
@@ -59,7 +59,7 @@ Andrea Giorgio Bartolini and Gianni Ferretti
 
 ---
 
-## Session 3
+### Session 3
 
 *Session Chair: Lena Buffoni*
 
@@ -79,7 +79,7 @@ Martin Sjölund
 
 ---
 
-## Session 4
+### Session 4
 
 *Session Chair: Bernhard Bachmann*
 
@@ -97,7 +97,7 @@ Adrian Pop
 
 ---
 
-## Panel Discussion
+### Panel Discussion
 
 **16.35–16.50 · Future Directions of OpenModelica – Next 5 years and Next 20 years**  
 *Chair: Lena Buffoni*
@@ -106,6 +106,6 @@ Adrian Pop
 
 ---
 
-## OSMC Annual Meeting
+### OSMC Annual Meeting
 
 **17.00–18.00 · Open Source Modelica Consortium Annual Statutory Meeting**
