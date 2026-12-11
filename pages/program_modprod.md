@@ -25,7 +25,7 @@ Linköping February 2-3, 2027
 Prof. Peter Fritzson, Linköping University.  
 
 **Tutorial 2: Vibe Coding**  
-Dr. Mattias Titger, Linköping University
+Dr. Mattias Tiger, Linköping University
   
 **Tutorial 2: To be announced.**  
     
