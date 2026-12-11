@@ -8,10 +8,10 @@ permalink: "/keynotes/"
 ---
 
 <div style="display: flex; align-items: center; gap: 20px;">
-    <img src="{{ site.urlimg }}/fredrikheinz.jpeg" alt="" width="147" style="width: 147; height: auto;">
+    <img src="{{ site.urlimg }}/mattiastiger.jpg" alt="" width="147" style="width: 147; height: auto;"><img src="{{ site.urlimg }}/fredrikheinz.jpeg" alt="" width="147" style="width: 147; height: auto;">
     <div style="max-width: 400px;">
         <p>
-                       <b>Prof. Fredrik Heinz</b><br>
+                       <b>Mattis Tiger and Prof. Fredrik Heinz</b><br>
             Linköping University<br>
             <i>Title: To be announced."</i>
                </p>
