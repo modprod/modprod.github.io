@@ -38,6 +38,8 @@ In cooperation with INCOSE Sweden and IEEE Computer Society Swedish Chapter
 ### Preliminary Keynote Speakers
 
 **Staffan Truvé**, CTO, Recorded Future. *Title: To be announced.*
+**Mattias Tiger and Prof. Fredrik Heinz**, Linköping University. *Title: To be announced.*
+**Prof. Hans Vangeluwe**, University of Antwerp. *Twinning For and By (Cyber-Physical) Systems Engineering*
 
 ### Topics
 The workshop is concerned with, but not limited to, the following themes:
