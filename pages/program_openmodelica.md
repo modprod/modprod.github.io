@@ -1,29 +1,36 @@
 ---
 layout: page
 sidebar: right
-title: "OpenModelica Annual Workshop 2026 – Final Program"
+title: "OpenModelica Annual Workshop 2026"
 subheadline: ""
 teaser: ""
 permalink: "/program_openmodelica/"
 ---
 
-**Monday, February 2, 2027**
+### Preliminary Program
+Linköping, February 1, 2027
 
 Supported by the **Open Source Modelica Consortium (OSMC)** and **Linköping University (LIU)**
 
 ---
 
-**08.15–08.30 · Meeting opens**
+#### 08:15–08:30 · ☕ Registration and coffee
+*Location: Outside room A2*
 
-### Opening
+---
+
+#### 8:30 - 8:40 · Workshop Opening
+
+*Location: Room A2*
 
 **08.30–08.40 · Workshop Opening**  
 Lena Buffoni, Chair (Linköping University)
 
 ---
 
-### Session 1
+#### 8:40-10:35 · Session 1
 
+*Location: Room A2*  
 *Session Chair: Martin Sjölund*
 
 **08.40–09.00 · Status and Directions of OpenModelica**  
@@ -38,12 +45,16 @@ Adrian Pop and Abdelazim Hussien (Linköping University, Sweden)
 **10.10–10.35 · Towards a new optimization runtime for OpenModelica**  
 Linus Langenkamp and Bernhard Bachmann (University of Applied Sciences Bielefeld, Germany)
 
-☕ **10.35–11.05 · Coffee break**
-
+---
+  
+#### 10:35–11:05 · ☕ Coffee break 
+*Location: Outside room A2*
+  
 ---
 
-### Session 2
+#### 11:05-12:20 · Session 2
 
+*Location: Room A2*  
 *Session Chair: Francesco Casella*
 
 **11.05–11.30 · Notebook Tools for Facilitating the Usage of Dynawo's Modelica Library in OpenModelica**  
@@ -55,12 +66,16 @@ Jan Peter Axelsson
 **11.55–12.20 · Teaching Modelica Through Multi-physics Engineering Examples: A Structured Educational Library**  
 Andrea Giorgio Bartolini and Gianni Ferretti
 
-🍽️ **12.20–13.15 · Lunch break**
-
+---
+  
+#### 12.20–13.15 · 🍽️ Lunch 
+*Location: Mjellerumsgården*
+  
 ---
 
-### Session 3
+#### 13:15-14:55 · Session 3
 
+*Location: Room A2*  
 *Session Chair: Lena Buffoni*
 
 **13.15–13.40 · Current Status and Technical Overview of OpenModelica and its Development Environment**  
@@ -75,12 +90,16 @@ John Tinnerholm
 **14.30–14.55 · Going from MetaModelica to Rust**  
 Martin Sjölund
 
-☕ **14.55–15.05 · Coffee break**
-
+---
+  
+#### 14:55–15:05 · ☕ Coffee break 
+*Location: Outside room A2*
+  
 ---
 
-### Session 4
+#### 15.05–16.35 · Session 4
 
+*Location: Room A2*  
 *Session Chair: Bernhard Bachmann*
 
 **15.05–15.30 · Towards a strict rule set for models with guaranteed solvability**  
@@ -97,15 +116,22 @@ Adrian Pop
 
 ---
 
-### Panel Discussion
+#### 16.35–16.50 · Panel Discussion
 
-**16.35–16.50 · Future Directions of OpenModelica – Next 5 years and Next 20 years**  
+*Location: Room A2*  
 *Chair: Lena Buffoni*
 
-☕ **16.50–17.00 · Coffee break**
+**16.35–16.50 · Future Directions of OpenModelica – Next 5 years and Next 20 years**  
 
 ---
+  
+#### 16:50–17:00 · ☕ Coffee break 
+*Location: Outside room A2*
+  
+---
 
-### OSMC Annual Meeting
+#### OSMC Annual Meeting
+
+*Location: Room A2*  
 
 **17.00–18.00 · Open Source Modelica Consortium Annual Statutory Meeting**
