@@ -27,7 +27,7 @@ Prof. Peter Fritzson, Linköping University.
 **Tutorial 2: Vibe Coding**  
 Dr. Mattias Tiger, Linköping University
   
-**Tutorial 2: To be announced.**  
+**Tutorial 3: To be announced.**  
     
 ---
   
