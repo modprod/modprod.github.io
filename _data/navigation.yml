@@ -12,9 +12,9 @@
     url: "/workshops/"
   - title: "Keynote Speakers"
     url: "/keynotes/"
-    title: "OpenModelica Program"
+  - title: "OpenModelica Program"
     url: "/program_openmodelica/"
-    title: "MODPROD Program"
+  - title: "MODPROD Program"
     url: "/program_modprod/"
 
 - title: Proceedings
