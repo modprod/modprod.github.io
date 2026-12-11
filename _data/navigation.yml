@@ -12,6 +12,8 @@
     url: "/workshops/"
   - title: "Keynote Speakers"
     url: "/keynotes/"
+    title: "OpenModelica Program"
+    url: "/program_openmodelica/"
 
 - title: Proceedings
   url: ""
