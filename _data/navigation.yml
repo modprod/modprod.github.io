@@ -14,6 +14,8 @@
     url: "/keynotes/"
     title: "OpenModelica Program"
     url: "/program_openmodelica/"
+    title: "MODPROD Program"
+    url: "/program_modprod/"
 
 - title: Proceedings
   url: ""
