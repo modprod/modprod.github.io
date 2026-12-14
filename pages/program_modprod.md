@@ -98,6 +98,7 @@ Kia Alemtar, Jacob Pantzar, Viktor Frid, Mattias Harris, Rajesh Mayilsamy, AdriÃ
 ---
 
 #### 17:15 Â· Technical Visit
+*Location: Terra Robotics Research Arena*
 
 ---
 
