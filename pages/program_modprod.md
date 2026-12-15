@@ -53,11 +53,12 @@ Lena Buffoni, Linköping University.
 **13:10-13:30 · Welcome and Information**
 Robert Braun, Linköping University
 
-**13:30-14:30 · Keynote: Twinning For and By (Cyber-Physical) Systems Engineering**  
-Prof. Hans Vangeluwe, University of Antwerp.  
-  
-**14:30-15:30 · Keynote: Title to be announced.**  
+**13:30-14:30 · Keynote: Title to be announced.**  
 Mattias Tiger and Prof. Fredrik Heinz, Linköping University.
+
+**14:30-15:30 · Keynote: Twinning For and By (Cyber-Physical) Systems Engineering**  
+Prof. Hans Vangeluwe, University of Antwerp.  
+
 
 
 ---
