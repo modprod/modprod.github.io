@@ -6,8 +6,8 @@
   side: left
   url: "/workshops/"
   dropdown:
-  - title: "Call for Participation"
-    url: "/cfp/"
+  - title: "Registration"
+    url: "/registration/"
   - title: "Participant Information"
     url: "/workshops/"
   - title: "Keynote Speakers"
