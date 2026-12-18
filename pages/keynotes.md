@@ -19,6 +19,8 @@ permalink: "/keynotes/"
 </div>
 Fredrik Heinz is a Professor of Computer Science at Linköping University and a leading Swedish AI researcher whose work focuses on trustworthy artificial intelligence, autonomous systems, and the development of safe, transparent, and reliable AI.
 
+Mattias Tiger is an Assistant Professor of Computer Science at Linköping University and a researcher in artificial intelligence and autonomous systems. His research focuses on developing safe, robust, and trustworthy AI systems that can reason about uncertainty, adapt to changing environments, and operate reliably in real-world applications.
+
 ___
 
 <div style="display: flex; align-items: center; gap: 20px;">
@@ -45,6 +47,6 @@ ___
                </p>
     </div>
 </div>
-Staffan Truvé is co-founder and Chief Technology Officer of Recorded Future and a technology entrepreneur with a background in computer science and artificial intelligence, focusing on the application of AI and large-scale data analysis to cyber threat intelligence and security.
+Johan Östman is a Principal Researcher at Recorded Future, specialising in artificial intelligence, cybersecurity, and privacy-preserving machine learning. He holds a PhD in Information Theory from Chalmers University of Technology and has a research background in distributed AI, federated learning, and the security of machine learning systems.
 
 
