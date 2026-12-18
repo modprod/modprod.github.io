@@ -36,11 +36,11 @@ Hans Vangheluwe is a Professor of Computer Science at the University of Antwerp 
 ___
 
 <div style="display: flex; align-items: center; gap: 20px;">
-    <img src="{{ site.urlimg }}/staffantruve.png" alt="" width="147" style="width: 147; height: auto;">
+    <img src="{{ site.urlimg }}/johanostman.jpg" alt="" width="147" style="width: 147; height: auto;">
     <div style="max-width: 400px;">
                <p>
-                       <b>Dr. Staffan Truvé</b><br>
-                       CTO, Recorded Future<br>
+                       <b>Johan Östman</b><br>
+                       Recorded Future<br>
                        <i>Title: To be announced.</i>
                </p>
     </div>
